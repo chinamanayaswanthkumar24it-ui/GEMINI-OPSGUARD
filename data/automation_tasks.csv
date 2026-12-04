@@ -1,0 +1,4 @@
+task_id,task,domain
+TASK-001,Sort and label incoming product descriptions,e-commerce
+TASK-002,Review a customer refund request,e-commerce
+TASK-003,Summarize a public research article,general

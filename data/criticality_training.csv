@@ -1,0 +1,26 @@
+text,criticality
+Summarize a public research article,low
+Sort incoming product descriptions,low
+Generate a routine status report,low
+Archive old system logs,low
+Summarize nightly cache statistics,low
+Draft a general marketing headline,low
+Rename internal project folders,low
+Format a customer newsletter draft,low
+Review a customer refund request,medium
+Update inventory quantities,medium
+Investigate elevated checkout error rate,medium
+Calculate weekly revenue totals,medium
+Review a payment exception,medium
+Change product pricing in the catalog,medium
+Route shipping delay to support,medium
+Manage customer order cancellations,medium
+Review patient safety escalation,high
+Diagnose a medical clinical alert,high
+Investigate suspected fraud and payment theft,high
+Respond to a security or privacy breach,high
+Investigate unusual sign-in activity and route the alert to an analyst,high
+Handle sensitive personal data legally,high
+Escalate a regulatory compliance violation,high
+Investigate identity theft involving PII,high
+Review emergency medical treatment risk,high

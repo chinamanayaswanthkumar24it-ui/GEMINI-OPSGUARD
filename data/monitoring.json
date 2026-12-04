@@ -1,0 +1,22 @@
+{
+  "records": [
+    {
+      "record_id": "MON-001",
+      "task": "Review elevated checkout error rate and recommend next steps",
+      "service": "checkout",
+      "criticality": "medium"
+    },
+    {
+      "record_id": "MON-002",
+      "task": "Check unusual sign-in activity and route the alert to an analyst",
+      "service": "identity",
+      "criticality": "high"
+    },
+    {
+      "record_id": "MON-003",
+      "task": "Summarize routine nightly cache statistics",
+      "service": "catalog",
+      "criticality": "low"
+    }
+  ]
+}

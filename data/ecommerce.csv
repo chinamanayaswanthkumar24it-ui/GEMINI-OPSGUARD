@@ -1,0 +1,4 @@
+order_id,task,amount,criticality
+ORD-1001,Review delayed shipment and prepare a customer update,249.99,medium
+ORD-1002,Flag an unusual refund request for manual review,1250,medium
+ORD-1003,Check product listing details before publication,49.50,low
